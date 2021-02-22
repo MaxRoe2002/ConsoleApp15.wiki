@@ -63,8 +63,8 @@ The Application should:
 | 03 | Invalid number | choice = "miles" | Error Message |  | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. User interface is quite boring and dull.
+2. The user can only use 3 different metric conversions.
+3. Could ask questions at the end to see if they enjoyed the application to get feedback.
+4. Have a working home menu to allow users to decide what metric conversion they would like easier.
+5. Have a message saying "thank you for using my converter" to show gratitude to the user.
