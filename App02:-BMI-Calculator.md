@@ -54,25 +54,37 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests (48 Marks)
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+| Test No | Proposed Test | Expected Result | Actual Result |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | ok |
-| 03 | Feet to Miles | feet = 5280 | 1.0 | 1.0 | ok |
-| 04 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | ok |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | ok |
-| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.69 | ok |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | ok |
-| 08 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0 | ok |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | ok |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | ok |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0 | ok |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | ok |
+| 01 | Does the code run | The code should run | The code runs and starts up the BMI calculator |
+| 02 | Underweight class metric | The code should display as the user is underweight when the bmi results are underweight | Underweight is displayed | 
+| 03 | Normal class  metric | The code should display as the user is normal when the bmi results are normal | Normal is displayed | 
+| 04 | Overweight class metric | The code should display as the user is overweight when the bmi results are overweight | Overweight is displayed | 
+| 05 | Slightly obese metric | The code should display as the user is slightly obese when the bmi results are slightly obese | Slightly obese is displayed | 
+| 06 | Obese class metric | The code should display as the user is obese when the bmi results are obese | Obese is displayed | 
+| 07 | Very obese class metric | The code should display as the user is very obese when the bmi results are very obese | Very obese is displayed | 
+| 08 | Does the heading appear | Heading should appear | Heading appears | 
+| 09 | Does the BMI calculation work on metric | Code should calculate users BMI with various inputs | BMI Calculation works | 
+| 10 | Underweight class imperial | The code should display as the user is underweight when the bmi results are underweight | Underweight is displayed | 
+| 11 | Normal class imperial | The code should display as the user is normal when the bmi results are normal | Normal is displayed | 
+| 12 | Overweight class imperial | The code should display as the user is overweight when the bmi results are overweight | Overweight is displayed | 
+| 13 | Slightly obese class imperial | The code should display as the user is slightly obese when the bmi results are slightly obese | Slightly overweight is displayed | 
+| 14 | Obese class imperial | The code should display as the user is obese when the bmi results are obese | Obese is displayed | 
+| 15 | Very obese class imperial | The code should display as the user is very obese when the bmi results are very obese | Very obese is displayed | 
+| 16 | Does BMI calculation work on imperial | Code should calculate users BMI with various inputs | BMI calculation works | 
+| 17 | Miles to Metres | 1609.34 | 1609.34 | 
+| 18 | Miles to Metres | 3218.69 | 3218.69 | 
+| 19 | Metres to Miles | 1.0 | 1.0 | 
+| 20 | Metres to Miles | 2.0 | 2.0 | 
+| 21 | Metres to Feet | 3.28084 | 3.28084 | 
+| 22 | Metres to Feet | 6.56168 | 6.56168 | 
+| 23 | Feet to Metres | 1.0 | 1.0 |
+| 24 | Feet to Metres | 2.0 | 2.0 | 
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
+1. Maybe an example BMI calculation to show how the code properly works to the user.
+2. A size comparison table to that users can convert different measurements easier.
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
