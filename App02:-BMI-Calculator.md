@@ -57,22 +57,39 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | Test No | Proposed Test | Expected Result | Actual Result |
 |:---:|-----|------|------|------|------|
 | 01 | Does the code run | The code should run | The code runs and starts up the BMI calculator |
+
 | 02 | Underweight class metric | The code should display as the user is underweight when the bmi results are underweight | Underweight is displayed | 
+
 | 03 | Normal class  metric | The code should display as the user is normal when the bmi results are normal | Normal is displayed | 
+
 | 04 | Overweight class metric | The code should display as the user is overweight when the bmi results are overweight | Overweight is displayed | 
+
 | 05 | Slightly obese metric | The code should display as the user is slightly obese when the bmi results are slightly obese | Slightly obese is displayed | 
+
 | 06 | Obese class metric | The code should display as the user is obese when the bmi results are obese | Obese is displayed | 
+
 | 07 | Very obese class metric | The code should display as the user is very obese when the bmi results are very obese | Very obese is displayed | 
+
 | 08 | Does the heading appear | Heading should appear | Heading appears | 
+
 | 09 | Does the BMI calculation work on metric | Code should calculate users BMI with various inputs | BMI Calculation works | 
-| 10 | Underweight class imperial | The code should display as the user is underweight when the bmi results are underweight | Underweight is displayed | 
+
+| 10 | Underweight class imperial | The code should display as the user is underweight when the bmi results are underweight | Underweight is displayed |
+ 
 | 11 | Normal class imperial | The code should display as the user is normal when the bmi results are normal | Normal is displayed | 
+
 | 12 | Overweight class imperial | The code should display as the user is overweight when the bmi results are overweight | Overweight is displayed | 
+
 | 13 | Slightly obese class imperial | The code should display as the user is slightly obese when the bmi results are slightly obese | Slightly overweight is displayed | 
+
 | 14 | Obese class imperial | The code should display as the user is obese when the bmi results are obese | Obese is displayed | 
+
 | 15 | Very obese class imperial | The code should display as the user is very obese when the bmi results are very obese | Very obese is displayed | 
+
 | 16 | Does BMI calculation work on imperial | Code should calculate users BMI with various inputs | BMI calculation works | 
+
 | 17 | Miles to Metres | 1609.34 | 1609.34 | 
+
 | 18 | Miles to Metres | 3218.69 | 3218.69 | 
 | 19 | Metres to Miles | 1.0 | 1.0 | 
 | 20 | Metres to Miles | 2.0 | 2.0 | 
