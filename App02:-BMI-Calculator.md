@@ -55,7 +55,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 | Test No | Proposed Test | Expected Result | Actual Result |
-|:---:|-----|------|------|------|------|
+|:---:|-----|------|------|
 | 01 | Does the code run | The code should run | The code runs and starts up the BMI calculator |
 
 | 02 | Underweight class metric | The code should display as the user is underweight when the bmi results are underweight | Underweight is displayed | 
