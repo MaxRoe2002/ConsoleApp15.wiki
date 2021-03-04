@@ -72,19 +72,15 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 14 | Obese class imperial | The code should display as the user is obese when the bmi results are obese | Obese is displayed | 
 | 15 | Very obese class imperial | The code should display as the user is very obese when the bmi results are very obese | Very obese is displayed | 
 | 16 | Does BMI calculation work on imperial | Code should calculate users BMI with various inputs | BMI calculation works | 
-| 17 | Miles to Metres | 1609.34 | 1609.34 | 
-| 18 | Miles to Metres | 3218.69 | 3218.69 | 
-| 19 | Metres to Miles | 1.0 | 1.0 | 
-| 20 | Metres to Miles | 2.0 | 2.0 | 
-| 21 | Metres to Feet | 3.28084 | 3.28084 | 
-| 22 | Metres to Feet | 6.56168 | 6.56168 | 
-| 23 | Feet to Metres | 1.0 | 1.0 |
-| 24 | Feet to Metres | 2.0 | 2.0 | 
+| 17 | Does the web app load | Web app should load | Web app loaded | 
+| 18 | Does the web app have different options | the web app should have different options on which app to use | Web app has multiple options | 
+| 19 | Do the options go to different links | The links should lead to another page | Links lead to another page | 
+| 20 | Does the BMI calculation work | BMI Calculation should work| BMI Calculation works | 
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Maybe an example BMI calculation to show how the code properly works to the user.
 2. A size comparison table to that users can convert different measurements easier.
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+3. Web app maybe should look a bit nicer as its quite plain.
+4. Add a menu so that the user can choose between metric or imperial so they don't have to type which option they want.
+5. Add more information about the different weight categories so that it can teach users more about themselves.
