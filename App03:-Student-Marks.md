@@ -33,7 +33,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Results of Unit Testing (44 Marks)
 *Unit testing screen shot to be inserted by the student*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result |
-|:---:|-----|------|------|------|------|
+|:---:|-----|------|------|------|
 | 01 | Output heading | Outputting the heading | Student Marks by Max Roe | Heading is outputted | 
 | 02 | Input a number for a student | Inputted 50 to Bradley | 50 marks should be given to Bradley| Marks have been given | 
 | 03 | Output the mean | 40,40,50,60,70,80,60,90,40,30 | Mean should be displayed | Mean is displayed | 
