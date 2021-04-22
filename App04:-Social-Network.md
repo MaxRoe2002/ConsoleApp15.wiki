@@ -30,6 +30,10 @@ The user can:-
 ![Class Diagram](https://github.com/MaxRoe2002/ConsoleApp15/blob/master/ConsoleAppProject/App04/app4%20class%20diagram.PNG)
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
+![Testing1](https://github.com/MaxRoe2002/ConsoleApp15/blob/master/ConsoleAppProject/App04/testing1.PNG)
+![Testing2](https://github.com/MaxRoe2002/ConsoleApp15/blob/master/ConsoleAppProject/App04/testing2.PNG)
+![Testing3](https://github.com/MaxRoe2002/ConsoleApp15/blob/master/ConsoleAppProject/App04/testing%203.PNG)
+![Testing4](https://github.com/MaxRoe2002/ConsoleApp15/blob/master/ConsoleAppProject/App04/testing%204.PNG)
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
