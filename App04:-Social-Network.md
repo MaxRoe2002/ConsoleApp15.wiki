@@ -38,8 +38,8 @@ The user can:-
 *NONE*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Make a more cleaner and better looking interface for the user by addig a network app.
+2. Maybe add a search by post name.
+3. Allow the user to actually post a picture and display it instead of just the photo name.
+4. Make the like and unlike functions work a bit better since it doesn't show if a post is liked or not.
+5. Potentially add a function to allow the user to browse popular posts from multiple users.
